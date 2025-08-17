@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Котик в коробке</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🐱 Котик в коробке 🎁</h1>
+        
+        <div class="game-area">
+            <div class="box" id="box">
+                <div class="box-lid" id="boxLid"></div>
+                <div class="box-body"></div>
+                <div class="cat" id="cat">
+                    <div class="cat-head">
+                        <div class="cat-ears">
+                            <div class="ear left-ear"></div>
+                            <div class="ear right-ear"></div>
+                        </div>
+                        <div class="cat-face">
+                            <div class="cat-eyes">
+                                <div class="eye left-eye"></div>
+                                <div class="eye right-eye"></div>
+                            </div>
+                            <div class="cat-nose"></div>
+                            <div class="cat-mouth"></div>
+                        </div>
+                        <div class="cat-whiskers">
+                            <div class="whisker left-whisker-1"></div>
+                            <div class="whisker left-whisker-2"></div>
+                            <div class="whisker left-whisker-3"></div>
+                            <div class="whisker right-whisker-1"></div>
+                            <div class="whisker right-whisker-2"></div>
+                            <div class="whisker right-whisker-3"></div>
+                        </div>
+                    </div>
+                    <div class="cat-body">
+                        <div class="cat-tail"></div>
+                        <div class="cat-paws">
+                            <div class="paw front-left"></div>
+                            <div class="paw front-right"></div>
+                            <div class="paw back-left"></div>
+                            <div class="paw back-right"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <button class="action-btn" id="actionBtn">Открыть коробку! 🎁</button>
+            
+            <div class="instructions">
+                <p>🎯 <strong>Нажми на кнопку</strong>, чтобы открыть коробку и увидеть котика!</p>
+                <p>🐱 <strong>Котик сам нажмет на кнопку</strong> через 3 секунды и спрячется!</p>
+                <p class="hint">💡 <em>Котик светится и автоматически управляет коробкой!</em></p>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
